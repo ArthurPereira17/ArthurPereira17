@@ -60,8 +60,8 @@ Sou estudante de **Ciência da Computação** no 3º período, movido pela curio
 
 <div align="center">
 
-![Arthur's GitHub stats](https://github-readme-stats.vercel.app/api?username=SEU_USERNAME&show_icons=true&theme=default&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USERNAME&layout=compact&theme=default&hide_border=true)
+![Arthur's GitHub stats](https://github-readme-stats.vercel.app/api?username=ArthurPereira17&show_icons=true&theme=default&hide_border=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ArthurPereira17&layout=compact&theme=default&hide_border=true)
 
 </div>
 
