@@ -14,7 +14,7 @@
 
 ## 👤 Sobre mim
 
-Sou estudante de **Ciência da Computação** no 3º período, movido pela curiosidade de entender como as coisas funcionam por dentro. Gosto de construir soluções tanto no **back-end** quanto no **front-end**, e tenho interesse crescente por **Inteligência Artificial**. Aqui você vai encontrar projetos pessoais e trabalhos acadêmicos que fiz ao longo da minha jornada.
+Sou estudante de **Ciência da Computação** no 4º período, movido pela curiosidade de entender como as coisas funcionam por dentro. Gosto de construir soluções tanto no **back-end** quanto no **front-end**, e tenho interesse crescente por **Inteligência Artificial**. Aqui você vai encontrar projetos pessoais e trabalhos acadêmicos que fiz ao longo da minha jornada.
 
 ---
 
