@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**Estudante de Ciência da Computação · 3/9 · Apaixonado por tecnologia**
+**Estudante de Ciência da Computação · 4/9 · Apaixonado por tecnologia**
 
 ![Em formação](https://img.shields.io/badge/🎓_Em_formação-blue?style=flat-square)
 ![Brasil](https://img.shields.io/badge/🌎_Brasil-green?style=flat-square)
